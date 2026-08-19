@@ -1,0 +1,13 @@
+[project]
+name = "research-mcp"
+version = "0.1.0"
+description = "MCP server for academic paper search, citation graphs, and full-text reading"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = ["fastmcp", "httpx", "pymupdf"]
+
+[project.scripts]
+research-mcp = "main:main"
+
+[tool.uv]
+package = true
